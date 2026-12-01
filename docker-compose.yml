@@ -1,0 +1,10 @@
+services:
+  sketchpad:
+    build:
+      context: .
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmmirror.com}
+    image: parametric-sketchpad:1.0.0
+    ports:
+      - "8080:80"
+    restart: unless-stopped

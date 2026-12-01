@@ -1,0 +1,6 @@
+node_modules
+dist
+.git
+.npm-cache
+e2e-report.json
+*.log
